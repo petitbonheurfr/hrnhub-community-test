@@ -1,0 +1,5 @@
+{
+  "schema": "hrnhub.user_task/1",
+  "instruction": "In the current working directory, create a file named RESULT.txt whose only content is the line: HRNHub community task OK",
+  "workdir": "."
+}
