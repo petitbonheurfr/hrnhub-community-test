@@ -1,5 +1,5 @@
 {
   "schema": "hrnhub.user_task/1",
-  "instruction": "In the current working directory, create a file named RESULT.txt whose only content is the line: HRNHub community task OK",
+  "instruction": "Create exactly one file named ANSWER.txt in the current working directory. Its complete content must be the number 42 followed by one newline (UTF-8). Do not create or change any other files.",
   "workdir": "."
 }
